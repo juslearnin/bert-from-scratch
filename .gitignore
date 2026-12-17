@@ -1,0 +1,58 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing and coverage
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Type checking and linting
+.mypy_cache/
+.ruff_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# ML datasets
+data/raw/*
+data/processed/*
+
+# Model checkpoints and weights
+checkpoints/
+models/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Experiment outputs
+runs/
+logs/
+wandb/
+mlruns/
+
+# Temporary files
+*.tmp
+*.log
